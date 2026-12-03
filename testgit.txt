@@ -1,1 +1,1 @@
-hey there we are learning git applications
+This is the first feature of our application.
